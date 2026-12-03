@@ -7,7 +7,7 @@ I work in marketing for a business event called [Nordic Business Forum](https://
 
 **[Haapa](https://haapa.app)** · a free, offline workout logger. *Work in progress.*
 
-To help me in my daily marketing work, I also made an agent skill:
+To help me in my daily marketing work, I also made these two agent skills:
 
 **[grandma](https://github.com/theopelle/grandma)** · an AI skill that tests your website, emails, or any other interface the way an impatient, not very techy reader would.
 
