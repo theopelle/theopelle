@@ -11,6 +11,8 @@ To help me in my daily marketing work, I also made an agent skill:
 
 **[grandma](https://github.com/theopelle/grandma)** · an AI skill that tests your website, emails, or any other interface the way an impatient, not very techy reader would.
 
+**[made-simple](https://github.com/theopelle/made-simple)** · an AI skill to help you find the simplest thing that fully does the real job, before you build the wrong thing.
+
 ---
 
 Get in touch if you'd like to chat about any of this, or just to chat: [theodevprojects@gmail.com](mailto:theodevprojects@gmail.com) · [LinkedIn](https://www.linkedin.com/in/theotimepelle/)
